@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-30",
+    "tool": "hermes-studio",
+    "tool_name": "Hermes Studio",
+    "title": "只提交变更并带 revision 更新目标",
+    "scenario": "多轮对话里维护同一批 session goals 时，重试或并发写入很容易用旧快照覆盖别人刚做的更新。你需要只提交变更，并在冲突后重读再写。",
+    "level": "专家",
+    "file": "tips/2026-11-30-hermes-studio-docs-chat-chain-changes-2026-10-22-session-task-.md",
+    "source_title": "docs/chat-chain-changes/2026-10-22-session-task-summaries.md",
+    "source_url": "https://github.com/EKKOLearnAI/hermes-studio/blob/main/docs/chat-chain-changes/2026-10-22-session-task-summaries.md"
+  },
+  {
     "date": "2026-11-27",
     "tool": "codex",
     "tool_name": "Codex CLI",
