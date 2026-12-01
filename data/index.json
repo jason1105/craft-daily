@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-01",
+    "tool": "claude-code",
+    "tool_name": "Claude Code",
+    "title": "TypeScript 会话内热加插件目录",
+    "scenario": "长会话 agent 已经启动并积累了上下文，临时需要挂载另一个本地插件目录，又不想重建 session。",
+    "level": "专家",
+    "file": "tips/2026-12-01-claude-code-plugins-in-the-sdk.md",
+    "source_title": "Plugins in the SDK",
+    "source_url": "https://code.claude.com/docs/en/agent-sdk/plugins.md"
+  },
+  {
     "date": "2026-11-30",
     "tool": "hermes-studio",
     "tool_name": "Hermes Studio",
