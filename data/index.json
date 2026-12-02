@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-02",
+    "tool": "codex",
+    "tool_name": "Codex CLI",
+    "title": "Auto-review 需显式指定审查器",
+    "scenario": "你已把 approval_policy 调成 on-request，期望需要审批的动作交给 reviewer 自动判断，但每次仍停下来等人批准。",
+    "level": "进阶",
+    "file": "tips/2026-12-02-codex-auto-review.md",
+    "source_title": "Auto-review",
+    "source_url": "https://learn.chatgpt.com/docs/sandboxing/auto-review.md"
+  },
+  {
     "date": "2026-12-01",
     "tool": "claude-code",
     "tool_name": "Claude Code",
