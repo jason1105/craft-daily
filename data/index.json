@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-04",
+    "tool": "hermes-studio",
+    "tool_name": "Hermes Studio",
+    "title": "显式设 0 关闭通知内容预览",
+    "scenario": "隐私敏感的生产部署里，你不希望会话标题或回复摘要出现在推送网关、APNs 或锁屏上。需要在部署级显式关闭内容预览，避免默认开启导致内容外传。",
+    "level": "进阶",
+    "file": "tips/2026-12-04-hermes-studio-docs-notification-content-preview-md.md",
+    "source_title": "docs/notification-content-preview.md",
+    "source_url": "https://github.com/EKKOLearnAI/hermes-studio/blob/main/docs/notification-content-preview.md"
+  },
+  {
     "date": "2026-12-02",
     "tool": "codex",
     "tool_name": "Codex CLI",
