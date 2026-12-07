@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-07",
+    "tool": "claude-code",
+    "tool_name": "Claude Code",
+    "title": "项目权限模式被本地选择覆盖",
+    "scenario": "你给项目 `.claude/` 配了默认权限模式，但同文件夹新会话仍按你上次手动选的模式跑，项目默认像没生效。",
+    "level": "专家",
+    "file": "tips/2026-12-07-claude-code-desktop-application.md",
+    "source_title": "Desktop application",
+    "source_url": "https://code.claude.com/docs/en/desktop.md"
+  },
+  {
     "date": "2026-12-04",
     "tool": "hermes-studio",
     "tool_name": "Hermes Studio",
