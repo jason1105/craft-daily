@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-08",
+    "tool": "codex",
+    "tool_name": "Codex CLI",
+    "title": "离线导出已保存威胁模型",
+    "scenario": "Standard、Deep 或 Diff 扫描完成后，需要把已保存的威胁模型导出成 Markdown 用于分享或归档，但不想重新登录或触发新的模型调用。",
+    "level": "进阶",
+    "file": "tips/2026-12-08-codex-codex-security-cli-quickstart.md",
+    "source_title": "Codex Security CLI quickstart",
+    "source_url": "https://learn.chatgpt.com/docs/security/cli.md"
+  },
+  {
     "date": "2026-12-07",
     "tool": "claude-code",
     "tool_name": "Claude Code",
