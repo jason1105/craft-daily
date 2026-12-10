@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-10",
+    "tool": "claude-code",
+    "tool_name": "Claude Code",
+    "title": "用 /batch 把大改动拆成隔离子代理",
+    "scenario": "你要推进一个会触及大量文件的大改动，既不想手动派发多个会话，又担心并行编辑互相踩文件。",
+    "level": "进阶",
+    "file": "tips/2026-12-10-claude-code-run-agents-in-parallel.md",
+    "source_title": "Run agents in parallel",
+    "source_url": "https://code.claude.com/docs/en/agents.md"
+  },
+  {
     "date": "2026-12-09",
     "tool": "hermes-studio",
     "tool_name": "Hermes Studio",
