@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-11",
+    "tool": "codex",
+    "tool_name": "Codex CLI",
+    "title": "开启管理员专用域名白名单",
+    "scenario": "组织只允许通过托管代理访问少量域名，但担心普通用户配置或逐域审批绕过管理员白名单。此时需要在 Agent Security 策略中收紧域名白名单。",
+    "level": "专家",
+    "file": "tips/2026-12-11-codex-agent-security.md",
+    "source_title": "Agent Security",
+    "source_url": "https://learn.chatgpt.com/docs/enterprise/agent-security.md"
+  },
+  {
     "date": "2026-12-10",
     "tool": "claude-code",
     "tool_name": "Claude Code",
