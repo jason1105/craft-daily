@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-14",
+    "tool": "hermes-studio",
+    "tool_name": "Hermes Studio",
+    "title": "升级后必须重启 bridge 并重试失败会话",
+    "scenario": "刚部署 Hermes 0.21.5 兼容修复，或升级 Hermes 后首个聊天请求报 `worker closed without a response` / connection refused。旧 bridge 进程可能仍按旧启动路径运行，已失败的会话也不会自动恢复。",
+    "level": "进阶",
+    "file": "tips/2026-12-14-hermes-studio-docs-chat-chain-changes-2026-09-27-hermes-runtim.md",
+    "source_title": "docs/chat-chain-changes/2026-09-27-hermes-runtime-bootstrap.md",
+    "source_url": "https://github.com/EKKOLearnAI/hermes-studio/blob/main/docs/chat-chain-changes/2026-09-27-hermes-runtime-bootstrap.md"
+  },
+  {
     "date": "2026-12-11",
     "tool": "codex",
     "tool_name": "Codex CLI",
