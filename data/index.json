@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-16",
+    "tool": "codex",
+    "tool_name": "Codex CLI",
+    "title": "先查策略优先级再开 Work Cloud 同步",
+    "scenario": "你要开启 Local computer access with Work Cloud，团队已用 Global API/Terraform 管理策略，但某个环境想通过覆盖改审批、MCP 或插件控制。此时需要先确认成员的 effective policy 与策略优先级。",
+    "level": "专家",
+    "file": "tips/2026-12-16-codex-configuration-reference.md",
+    "source_title": "Configuration Reference",
+    "source_url": "https://learn.chatgpt.com/docs/config-file/config-reference.md"
+  },
+  {
     "date": "2026-12-15",
     "tool": "claude-code",
     "tool_name": "Claude Code",
