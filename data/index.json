@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-17",
+    "tool": "hermes-studio",
+    "tool_name": "Hermes Studio",
+    "title": "DSH 与其他 ACP 分开设超时",
+    "scenario": "健康的 ACP agent 启动超过 Studio 固定等待时，需要分别放宽 DSH 与其他原生 ACP 控制请求，并单独控制模型发现子进程的总时限。多环境部署时还要确认覆盖值作用于 Studio 服务器本身。",
+    "level": "进阶",
+    "file": "tips/2026-12-17-hermes-studio-docs-chat-chain-changes-2026-11-01-acp-timeouts-.md",
+    "source_title": "docs/chat-chain-changes/2026-11-01-acp-timeouts.md",
+    "source_url": "https://github.com/EKKOLearnAI/hermes-studio/blob/main/docs/chat-chain-changes/2026-11-01-acp-timeouts.md"
+  },
+  {
     "date": "2026-12-16",
     "tool": "codex",
     "tool_name": "Codex CLI",
