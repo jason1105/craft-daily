@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-18",
+    "tool": "claude-code",
+    "tool_name": "Claude Code",
+    "title": "企业启动器要写进 settings 的 env",
+    "scenario": "公司要求所有进程必须经过强制启动器，以注入凭据或施加网络控制；但后台服务由 Claude Code 按需拉起，不会读取 shell profile。只在 shell 里 export，后台服务和它托管的会话仍会裸跑。",
+    "level": "进阶",
+    "file": "tips/2026-12-18-claude-code-run-claude-code-behind-a-corporate-launcher.md",
+    "source_title": "Run Claude Code behind a corporate launcher",
+    "source_url": "https://code.claude.com/docs/en/corporate-launcher.md"
+  },
+  {
     "date": "2026-12-17",
     "tool": "hermes-studio",
     "tool_name": "Hermes Studio",
