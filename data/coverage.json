@@ -54,7 +54,8 @@
     "https://learn.chatgpt.com/docs/sandboxing/auto-review.md",
     "https://learn.chatgpt.com/docs/security/cli.md",
     "https://learn.chatgpt.com/docs/enterprise/agent-security.md",
-    "https://learn.chatgpt.com/docs/config-file/config-reference.md"
+    "https://learn.chatgpt.com/docs/config-file/config-reference.md",
+    "https://learn.chatgpt.com/docs/developer-settings.md"
   ],
   "hermes-studio": [
     "EKKOLearnAI/hermes-studio:docs/workflow.md",
