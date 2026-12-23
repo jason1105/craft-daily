@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-23",
+    "tool": "hermes-studio",
+    "tool_name": "Hermes Studio",
+    "title": "任务列表 100 条上限不是删除",
+    "scenario": "你在排查“旧任务消失”，翻页到底仍看不到，怀疑历史被清理。实际上每个筛选列表有 100 条窗口，存储里的 goal 并未删除。",
+    "level": "进阶",
+    "file": "tips/2026-12-23-hermes-studio-docs-chat-chain-changes-2026-10-23-session-task-.md",
+    "source_title": "docs/chat-chain-changes/2026-10-23-session-task-list.md",
+    "source_url": "https://github.com/EKKOLearnAI/hermes-studio/blob/main/docs/chat-chain-changes/2026-10-23-session-task-list.md"
+  },
+  {
     "date": "2026-12-21",
     "tool": "codex",
     "tool_name": "Codex CLI",
