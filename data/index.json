@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-24",
+    "tool": "claude-code",
+    "tool_name": "Claude Code",
+    "title": "自建runner切模型后端先查策略盲区",
+    "scenario": "你正在把团队的自托管 runner 从默认 Anthropic API 改指向 Bedrock 或 Google Cloud 以便走自有云合同，准备上线时。此时若不清楚该配置的副作用，组织策略会在会话里静默失效。",
+    "level": "专家",
+    "file": "tips/2026-12-24-claude-code-self-hosted-environments.md",
+    "source_title": "Self-hosted environments",
+    "source_url": "https://code.claude.com/docs/en/self-hosted-environments.md"
+  },
+  {
     "date": "2026-12-23",
     "tool": "hermes-studio",
     "tool_name": "Hermes Studio",
