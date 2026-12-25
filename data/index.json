@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-25",
+    "tool": "codex",
+    "tool_name": "Codex CLI",
+    "title": "Sites 权限别靠藏按钮，要服务端校验",
+    "scenario": "你正在做一个需要按人隔离记录的内部站点，界面上只对管理员显示更新状态的按钮。上线前需要确认普通账号实际能读改哪些记录，而不是只看按钮有没有藏好。",
+    "level": "进阶",
+    "file": "tips/2026-12-25-codex-create-a-site.md",
+    "source_title": "Create a site",
+    "source_url": "https://learn.chatgpt.com/docs/sites/creating-a-site.md"
+  },
+  {
     "date": "2026-12-24",
     "tool": "claude-code",
     "tool_name": "Claude Code",
