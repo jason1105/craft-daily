@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-28",
+    "tool": "hermes-studio",
+    "tool_name": "Hermes Studio",
+    "title": "把 budgetUsd 设为 0 暂停密钥",
+    "scenario": "某个客户端密钥要临时停用，但不想吊销后重发，也不愿丢掉已记录的 `spentUsd`。把它 `budgetUsd` 设为 0 即可暂停新请求，恢复时改回原上限或 `null`。",
+    "level": "进阶",
+    "file": "tips/2026-12-28-hermes-studio-docs-model-api-md.md",
+    "source_title": "docs/model-api.md",
+    "source_url": "https://github.com/EKKOLearnAI/hermes-studio/blob/main/docs/model-api.md"
+  },
+  {
     "date": "2026-12-25",
     "tool": "codex",
     "tool_name": "Codex CLI",
