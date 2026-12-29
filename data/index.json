@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "tool": "claude-code",
+    "tool_name": "Claude Code",
+    "title": "别抓 HTML，直接请求 Markdown 源",
+    "scenario": "让 agent 或脚本去读 Claude 文档时，默认抓回来的是整页 HTML，脚本、样式和 meta 标签会把上下文塞满。其实同一个页面有对应的 Markdown 版本。",
+    "level": "进阶",
+    "file": "tips/2026-12-29-claude-code-claude-tag.md",
+    "source_title": "Claude Tag",
+    "source_url": "https://code.claude.com/docs/en/claude-tag.md"
+  },
+  {
     "date": "2026-12-28",
     "tool": "hermes-studio",
     "tool_name": "Hermes Studio",
