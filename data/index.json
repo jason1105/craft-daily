@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-30",
+    "tool": "codex",
+    "tool_name": "Codex CLI",
+    "title": "Enter 改当前轮，Tab 排队下一轮",
+    "scenario": "Codex CLI 正在执行一个较长的任务，你中途发现方向要调整，或手里有一条只应在当前工作结束后才执行的后续指令。你需要在不打断当前 turn、也不浪费它的前提下，决定哪条消息立刻生效、哪条留到下一轮。",
+    "level": "进阶",
+    "file": "tips/2026-12-30-codex-prompting.md",
+    "source_title": "Prompting",
+    "source_url": "https://learn.chatgpt.com/docs/prompting.md"
+  },
+  {
     "date": "2026-12-29",
     "tool": "claude-code",
     "tool_name": "Claude Code",
