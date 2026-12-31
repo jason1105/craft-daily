@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "tool": "hermes-studio",
+    "tool_name": "Hermes Studio",
+    "title": "blur 设 0 会连饱和度一起禁用",
+    "scenario": "你想让某个区域的壁纸表面保留背景色和透明度，但不要毛玻璃效果时。直接删掉 blur 会回落到 wallpaper 的 glass 默认值，反而关不掉。",
+    "level": "专家",
+    "file": "tips/2026-12-31-hermes-studio-docs-theme-customization-md.md",
+    "source_title": "docs/theme-customization.md",
+    "source_url": "https://github.com/EKKOLearnAI/hermes-studio/blob/main/docs/theme-customization.md"
+  },
+  {
     "date": "2026-12-30",
     "tool": "codex",
     "tool_name": "Codex CLI",
