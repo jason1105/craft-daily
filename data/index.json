@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-01",
+    "tool": "claude-code",
+    "tool_name": "Claude Code",
+    "title": "关闭 SSH 会话要在每个来源都写 []",
+    "scenario": "你已经通过 server-managed settings 统一向组织下发 SSH 主机白名单，或想彻底关掉 Desktop 的 SSH 会话，但离线的笔记本或尚未拿到组织设置的机器，用户仍能从 Desktop 连上任意主机。",
+    "level": "专家",
+    "file": "tips/2027-01-01-claude-code-manage-ssh-sessions-for-your-organization.md",
+    "source_title": "Manage SSH sessions for your organization",
+    "source_url": "https://code.claude.com/docs/en/desktop-ssh-admin.md"
+  },
+  {
     "date": "2026-12-31",
     "tool": "hermes-studio",
     "tool_name": "Hermes Studio",
